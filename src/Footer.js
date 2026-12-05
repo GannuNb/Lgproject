@@ -55,7 +55,7 @@ const Footer = () => {
               <br />SY NO.46/1,17/A1,17 A2, REDLA KUNTA VILLAGE,
               <br />KODAD MANDAL, SURYAPET DIST, TELANGANA – 508206
             </p>
-            <p className="mb-2">CONTACT NO: 040-49471616</p>
+            <p className="mb-2">CONTACT NO: +91 8019526269</p>
             <p className="mb-2">Email: info@lgindustry.in</p>
           </div>
         </div>

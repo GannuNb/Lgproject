@@ -74,7 +74,7 @@ function ContactUs() {
 
           <li className="d-flex align-items-center mb-3">
             <i className="fas fa-phone-alt me-3" style={{ fontSize: '1.2em' }}></i>
-            <span>Phone: 040-49471616</span>
+            <span> Mobile: +91 8019526269</span>
           </li>
 
           <li className="d-flex align-items-center mb-3">
@@ -123,7 +123,7 @@ function ContactUs() {
 
             <div id="collapseOne" className="accordion-collapse collapse show">
               <div className="accordion-body">
-                You can reach us by phone at 040-49471616 or email us at
+                You can reach us by phone at +91 8019526269 or email us at
                 info@lgindustry.in during business hours.
               </div>
             </div>
